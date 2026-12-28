@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us & Request a Proposal | ASAP Research Consult</title>
+    <meta name="description" content="Contact ASAP Research Consult to discuss your project or request a tailored proposal.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">ASAP Research Consult</a>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="sectors.html">Sectors</a></li>
+                    <li><a href="approach.html">Approach</a></li>
+                    <li><a href="insights.html">Insights</a></li>
+                    <li><a href="contact.html" class="btn btn-primary">Request a Proposal</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section hero-small">
+            <svg class="hero-decor hero-decor-2" width="60" height="60" viewBox="0 0 60 60">
+                <rect x="10" y="10" width="40" height="40" fill="none" stroke="#002A50" stroke-width="2" transform="rotate(45 30 30)"/>
+            </svg>
+            <div class="container">
+                <h1>Contact Us & Request a Proposal</h1>
+                <p>Ready to strengthen your evidence base? Let us know about your project, and we will respond promptly.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="card-grid reveal" style="grid-template-columns: 1fr 2fr; align-items: start;">
+                    <div class="reveal-left">
+                        <h2>Get in Touch</h2>
+                        <p style="margin-bottom: 1.5rem;">We welcome enquiries from organisations and professionals seeking expert research and data support.</p>
+                        
+                        <div style="margin-bottom: 1.5rem; padding: 1.5rem; background: var(--pale-blue); border-radius: 8px; border-left: 4px solid var(--teal);">
+                            <h4 style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                Email Us Directly
+                            </h4>
+                            <a href="mailto:asapresearchinc@gmail.com?subject=Project%20Enquiry" style="font-weight: 600; font-size: 1.05rem; word-break: break-all;">asapresearchinc@gmail.com</a>
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem; padding: 1.5rem; background: var(--pale-blue); border-radius: 8px; border-left: 4px solid var(--gold);">
+                            <h4 style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                                Response Time
+                            </h4>
+                            <p>We aim to acknowledge all enquiries within 1–2 business days.</p>
+                        </div>
+
+                        <div style="background: linear-gradient(135deg, var(--navy), #001a33); color: var(--white); padding: 1.5rem; border-radius: 8px; margin-top: 2rem;">
+                            <h4 style="font-size: 1rem; color: var(--gold);">Partnership Enquiries</h4>
+                            <p style="font-size: 0.9rem; color: var(--pale-blue);">Research firms and institutions seeking ongoing technical support or white-label analytical partnerships are encouraged to use the form and select "Partnership or Other Enquiry".</p>
+                        </div>
+                    </div>
+
+                    <div class="form-container reveal-right">
+                        <h2 style="margin-bottom: 1.5rem;">Request a Proposal / General Enquiry</h2>
+                        <form name="proposal-request" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                            <input type="hidden" name="form-name" value="proposal-request">
+                            <p style="display: none;"><label>Don't fill this out if you're human: <input name="bot-field" /></label></p>
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="organisation">Organisation</label>
+                                <input type="text" id="organisation" name="organisation">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="country">Country</label>
+                                <input type="text" id="country" name="country">
+                            </div>
+                            <div class="form-group">
+                                <label for="enquiry-type">Type of Enquiry *</label>
+                                <select id="enquiry-type" name="enquiry-type" required>
+                                    <option value="">Please select...</option>
+                                    <option value="New Project Proposal">New Project Proposal</option>
+                                    <option value="General Consultation">General Consultation</option>
+                                    <option value="Partnership">Partnership or Other Enquiry</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service Required *</label>
+                                <select id="service" name="service" required>
+                                    <option value="">Please select...</option>
+                                    <option value="Data Analysis and Interpretation">Data Analysis and Interpretation</option>
+                                    <option value="Research Design and Advisory">Research Design and Advisory</option>
+                                    <option value="Research Quality Assurance">Research Quality Assurance</option>
+                                    <option value="Research and Data Training">Research and Data Training</option>
+                                    <option value="Outsourced Research Support">Outsourced Research Support</option>
+                                    <option value="Partnership or Other">Partnership or Other Enquiry</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="description">Brief Project Description *</label>
+                                <textarea id="description" name="description" placeholder="Please outline your objectives, timeline, and any specific data or methodological requirements." required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-method">Preferred Contact Method *</label>
+                                <select id="contact-method" name="contact-method" required>
+                                    <option value="Email">Email</option>
+                                    <option value="Video Call">Video Call</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Enquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <h3>ASAP Research Consult</h3>
+                <p>Research. Data. Evidence. Better Decisions.</p>
+            </div>
+            <div class="footer-links">
+                <a href="mailto:asapresearchinc@gmail.com">asapresearchinc@gmail.com</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 ASAP Research Consult. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
